@@ -1,0 +1,35 @@
+{
+  "name": "slack-chiebukuro-agent",
+  "version": "1.0.0",
+  "description": "Slack Chiebukuro Agent running in Socket Mode with ContextGraph and LLM Wiki integration",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "jest",
+    "test:e2e": "tsx tests/e2e/runner.ts"
+  },
+  "dependencies": {
+    "@slack/bolt": "^3.21.4",
+    "@slack/web-api": "^7.8.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.24",
+    "@types/ws": "^8.18.1",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "tsx": "^4.7.2",
+    "typescript": "^5.3.3"
+  },
+  "jest": {
+    "preset": "ts-jest",
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/unit/**/*.test.ts",
+      "**/tests/e2e/**/*.test.ts"
+    ]
+  }
+}
