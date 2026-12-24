@@ -1,5 +1,7 @@
 # Chiebukuro Slack Agent
 
+> **Status:** Archived hackathon entry. When a live Slack search fails or a graph query returns nothing, the bot shows prepared sample conversations and graph paths, so treat those replies as demo data. The Neo4j ContextGraph server is a separate project and is not included here.
+
 An autonomous, goal-oriented Slack Agent orchestrator written in TypeScript and Node.js. It integrates **Slack's Real-Time Search (RTS) API**, the **`chiebukuro` Neo4j ContextGraph (via Model Context Protocol - MCP stdio server)**, and a **Karpathy-style `LLM Wiki` knowledge base** to assist users with contextual retrieval, graph relationship tracing, and markdown distillation.
 
 ---
